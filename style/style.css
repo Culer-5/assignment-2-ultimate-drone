@@ -1,0 +1,796 @@
+/* I started using sections during my review after watching the workshop video.*/
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+ /*navbar start*/
+.navbar{
+    background-color: #C3D6DF;
+    width: 100%;
+    padding: 1px 20px;
+    /* overflow: hidden; */
+     position: fixed; 
+    z-index: 100;
+}
+.navbar .left{
+    float: left;
+}
+.navbar .left h2{
+   display: inline-block;
+}
+.navbar .left img{
+    width: 30px;
+    height: 30px;
+}
+.navbar .right {
+  float: right;
+}
+.navbar .right ul{
+    list-style-type: none;
+}
+.navbar .right ul li {
+    float: left;
+}
+.navbar .right ul li a{
+    display: block;
+    color: black;
+    padding: 25px ;
+}
+.navbar .right ul li a:hover {
+  color: #803BFE;
+}
+/* navbar end */
+/* hero start */
+.hero{
+    position: relative;
+}
+.hero .product img{
+width: 600px;
+height: 500px;
+position: absolute;
+left: 80px;
+top: 150px;
+}
+.hero .product .sale p{
+    width: 110px;
+    font-size: 24px;
+    background-color: #8E50FF;
+    border-radius: 20px;
+    position: absolute;
+    left: 100px;
+    top: 170px;
+}
+.hero .Description{
+  position: absolute;
+    left: 750px;
+    top: 200px;
+}
+.hero .Description h3{
+    display: inline-block;
+    margin: 0;
+   padding: 5px;
+   background-color: #A783FF;
+   font-size: 18px;
+   color: white;
+   border-radius: 25px;
+}
+.hero .Description h2{
+ font-size: 45px;
+}
+.hero .Description h2 span{
+    color: #8E50FF;
+}
+.hero .Description p{
+    font-size: 30px;
+}
+.hero .Description p del{
+    padding: 7px;
+}
+.hero .Description p span{
+    background-color: #FFE2E2;
+    color: #E7000A;
+    border-radius: 20px;
+    padding: 7px;
+}
+.Description button {
+    display: block;      
+    margin-top: 12px;     
+    width: 80%;       
+}
+.Description p button{
+    background-color: #8E50FF;
+    font-size: 35px;
+    border-radius: 30px;
+}
+.Description button{
+    background-color: white;
+    font-size: 35px;
+    border-radius: 30px;
+}
+/* hero end */
+/* keys start */
+.keys{
+   margin: auto;
+   text-align: center;
+    position: relative;
+}
+html {
+  scroll-behavior: smooth;
+}
+#keys {
+  position: relative;
+  top: 850px;
+}
+.keys h2{
+    font-size: 40px;
+    color: #333333;
+    margin-bottom: 15px;
+    position: absolute;
+    top: 950px;
+    left: 450px;
+}
+.keys h2 span{
+    color: #8E50FF;
+}
+.keys p{
+    font-size: 22px;
+    margin-bottom: 40px;
+    position: absolute;
+    top: 1020px;
+    left: 400px;
+}
+.keys .card1{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: 1050px;
+    left: 180px;
+  border-radius: 30px;
+}
+.keys .card1 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card1 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card1 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card1 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys .card2{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: 740px;
+    left: 500px;
+  border-radius: 30px;
+}
+.keys .card2 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card2 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card2 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card2 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys .card3{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: 430px;
+    left: 820px;
+  border-radius: 30px;
+}
+.keys .card3 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card3 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card3 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card3 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys .card4{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: 450px;
+    left: 180px;
+  border-radius: 30px;
+}
+.keys .card4 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card4 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card4 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card4 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys .card5{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: 140px;
+    left: 500px;
+  border-radius: 30px;
+}
+.keys .card5 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card5 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card5 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card5 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys .card6{
+   width: 300px;
+   height: 310px;
+   font-size: 30px;
+    background-color: #C3D6DF;
+    color: blue;
+    position: relative;
+    top: -170px;
+    left: 820px;
+  border-radius: 30px;
+}
+.keys .card6 h2{
+     margin: 0;
+    position: static;
+    color: #333333;
+}
+.keys .card6 h3{
+    margin: 0;
+    position: static;
+    color: #8E50FF;
+}
+.keys .card6 span{
+    font-size: 40px;
+    color: #6B4EA0;
+}
+.keys .card6 p{
+    margin: 0;
+    position: static;
+   color: #333333;
+}
+.keys > div {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+.keys > div:hover {
+  transform: translateY(-10px);
+  background-color: #d4e3eb;
+  border-color: #8E50FF;
+  box-shadow: 0 12px 24px rgba(142, 80, 255, 0.25);
+}
+.keys > div span {
+  display: inline-block;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.keys > div:hover span {
+  color: #8E50FF;
+  transform: scale(1.1);
+}
+/* keys end */
+/* exlpore start */
+.explore{
+    width: 90%;
+      background-color: #7c00ff;
+     color: #ffffff;
+    border-radius: 16px;
+     padding: 110px 260px 40px 45px;
+     margin: 60px;
+     position: relative;
+     top: -120px;
+}
+.explore span{
+    position: absolute;
+    left: 35px;
+    top: 30px;
+}
+.explore h2{
+    position: absolute;
+    top: 50px;
+     left: 30px;
+     font-size: 45px;
+     color: #ffffff;
+}
+.explore p{
+    position: absolute;
+    top: 105px;
+    left: 30px;
+}
+.explore button{
+position: absolute;
+top: 60px;
+right: 40px;
+color: #803BFE;
+padding: 20px;
+border-radius: 25px;
+}
+/* exlpore end */
+/* reviews start */
+.customers{
+    text-align: center;
+    margin: auto;   
+    color: #333333;
+    font-size: 25px;
+   position: relative;
+   top: -20px;
+}
+.customers span{
+    color: #803BFE;
+}
+.reviews{
+    position: relative;
+    top: 75px;
+     /*   overflow: visible;*/
+}
+.reviews .wrapper{
+     display: flow-root;
+}
+.reviews .wrapper::after {
+   content: "";
+    display: table;
+    clear: both;
+  /*  margin: 0 auto;*/
+}
+.reviews .left{
+     background-color: #FFFFFF;
+     width: 30%;
+     top: 120px;
+     margin-left: 100px;
+     padding: 20px;
+     text-align: center;
+     font-size: 30px;
+     border-radius: 30px;
+     border: 4px solid #3662bb;
+     float: left;
+     z-index: 1;
+    position: sticky;/*انا حاولت كذا طريقة عشان اخليه يثبت بس مش شغال  معايا*/
+}
+.reviews .left span{
+    color: #FDC700;
+    font-weight: bold;
+}
+.reviews .right{
+    float: left;
+       width: 55%;
+}
+.reviews .first{
+    height: 135px;
+    position: absolute;
+    left: 610px;
+     border: 4px solid #3662bb;
+     border-radius: 30px;
+}
+.reviews .right .first img{
+    width: 100;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+}
+.reviews .right .first h3{
+    float: left;
+    font-size: 28px;
+}
+.reviews .right .first h2, .reviews .right .first p{
+    margin: 0;
+    font-size: 18px;
+}
+.reviews .right .first span{
+    color: #FDC700;
+}
+.reviews .second{
+    height: 135px;
+    position: absolute;
+    left: 610px;
+    top: 170px;
+     border: 4px solid #3662bb;
+     border-radius: 30px;
+}
+.reviews .right .second img{
+    width: 100;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+}
+.reviews .right .second h3{
+    float: left;
+    font-size: 28px;
+}
+.reviews .right .second h2,p{
+    margin: 0;
+    font-size: 18px;
+}
+.reviews .right .second span{
+    color: #FDC700;
+}.reviews .third{
+    height: 135px;
+    position: absolute;
+    left: 610px;
+    top: 340px;
+     border: 4px solid #3662bb;
+     border-radius: 30px;
+}
+.reviews .right .third img{
+    width: 100;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+}
+.reviews .right .third h3{
+    float: left;
+    font-size: 28px;
+}
+.reviews .right .third h2,p{
+    margin: 0;
+    font-size: 18px;
+}
+.reviews .right .third span{
+    color: #FDC700;
+}
+.reviews .fourth{
+    height: 135px;
+    position: absolute;
+    left: 610px;
+    top: 510px;
+     border: 4px solid #3662bb;
+     border-radius: 30px;
+}
+.reviews .right .fourth img{
+    width: 100;
+    height: 100px;
+    border-radius: 50%;
+    float: left;
+}
+.reviews .right .fourth h3{
+    float: left;
+    font-size: 28px;
+}
+.reviews .right .fourth h2,p{
+    margin: 0;
+    font-size: 18px;
+}
+.reviews .right .fourth span{
+    color: #FDC700;
+}
+.more{
+    position: absolute;
+    top: 700px;
+    left: 860px;
+    background-color: #8E50FF;
+    color: #FFFFFF;
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 35px;
+}
+.clearfix{
+     clear: both;
+}
+/* reviews end */
+/* accessories start*/
+.accessories {
+    position: relative;
+    top: 700px;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+}
+.accessories span{
+   
+    color: #803BFE;
+}
+.accessories p{
+   font-size: 25px;
+    margin-top: 15px;
+}
+.accessories .Controller{
+    width: 23%;
+    background-color: #FFFFFF;
+    position: relative;
+    top: -650px;
+    left: 30px;
+    padding: 10px;
+    border: 2px solid #803BFE;
+    border-radius: 50px;
+    float: left;
+     margin-right: 1.5%;
+}
+.accessories .Controller img{
+    width: 190px;
+    height: 100px;
+    object-fit: cover;
+}
+.accessories .Controller h3{
+    text-align: left;
+}
+.accessories .Controller p{
+    font-size: 25px;
+    text-align: left;
+}
+.accessories .Controller span{
+    position: absolute;
+    top: 260px;
+    background-color: #8E50FF;
+    color: #FFFFFF;
+    padding: 2px;
+    border-radius: 50px;
+}
+.accessories .Travel{
+    width: 23%;
+    background-color: #FFFFFF;
+    position: relative;
+    top: -650px;
+    left: 30px;
+    padding: 10px;
+    border: 2px solid #803BFE;
+    border-radius: 50px;
+    float: left;
+      margin-right: 1.5%;
+}
+.accessories .Travel img{
+    width: 190px;
+    height: 100px;
+    object-fit: cover;
+}
+.accessories .Travel h3{
+    text-align: left;
+}
+.accessories .Travel p{
+    font-size: 25px;
+    text-align: left;
+}
+.accessories .Travel span{
+    position: absolute;
+    top: 260px;
+    background-color: #8E50FF;
+    color: #FFFFFF;
+    padding: 2px;
+    border-radius: 50px;
+}
+.accessories .Battery{
+    width: 23%;
+    background-color: #FFFFFF;
+    position: relative;
+    top: -650px;
+    left: 30px;
+    padding: 10px;
+    border: 2px solid #803BFE;
+    border-radius: 50px;
+    float: left;
+    margin-right: 1.5%;
+}
+.accessories .Battery img{
+    width: 190px;
+    height: 100px;
+    object-fit: cover;
+}
+.accessories .Battery h3{
+    text-align: left;
+}
+.accessories .Battery p{
+    font-size: 25px;
+    text-align: left;
+}
+.accessories .Battery span{
+    position: absolute;
+    top: 260px;
+    background-color: #8E50FF;
+    color: #FFFFFF;
+    padding: 2px;
+    border-radius: 50px;
+}
+.accessories .Safety{
+    width: 23%;
+    background-color: #FFFFFF;
+    position: relative;
+    top: -650px;
+    left: 30px;
+    padding: 10px;
+    border: 2px solid #803BFE;
+    border-radius: 50px;
+    float: left;
+}
+.accessories .Safety img{
+    width: 190px;
+    height: 100px;
+    object-fit: cover;
+}
+.accessories .Safety h3{
+    text-align: left;
+}
+.accessories .Safety p{
+    font-size: 25px;
+    text-align: left;
+}
+.accessories .Safety span{
+    position: absolute;
+    top: 260px;
+    background-color: #8E50FF;
+    color: #FFFFFF;
+    padding: 2px;
+    border-radius: 50px;
+}
+.accessories .all{
+position: absolute;
+top: -260px;
+left: 500px;
+background-color: #F7F6FF;
+border: 3px solid #803BFE;
+border-radius: 50px;
+padding: 10px;
+}
+.clearfix{
+    clear: both;
+}
+/* accessories end*/
+/* footer start*/
+.footer {
+    background-color: #131622;
+    color: white;
+    padding: 50px 0;
+    margin-top: 100px;
+    position: relative;
+    top: 850px;
+}
+.footer .container {
+    width: 90%;
+    margin: auto;
+}
+.footer .col1 {
+    float: left;
+    width: 34%;
+}
+.footer .col1 img {
+    width: 35px;
+    height: 35px;
+    background-color: #8E50FF;
+    border-radius: 8px;
+    float: left;
+    margin-right: 10px;
+}
+.footer .col1 h2 {
+    float: left;
+    margin: 5px 0 0 0;
+}
+.footer .col1 p {
+    clear: both;
+    color: #cccccc;
+    padding-top: 15px;
+    padding-right: 30px;
+    line-height: 1.6;
+}
+.footer .social {
+    margin-top: 20px;
+}
+.footer .social a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background-color: #1F2333;
+    color: white;
+    text-align: center;
+    line-height: 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 8px;
+}
+.footer .col2,
+.footer .col3,
+.footer .col4 {
+    float: left;
+    width: 22%;
+}
+.footer h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+.footer ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.footer ul li {
+    margin-bottom: 10px;
+}
+.footer ul li a {
+    color: #9CA3AF;
+    text-decoration: none;
+}
+.footer ul li a:hover {
+    color: white;
+}
+.footer hr {
+    border: 0;
+    border-top: 1px solid #262A3B;
+    margin: 30px 0;
+}
+.footer .bottom .left {
+    float: left;
+    color: #9CA3AF;
+    font-size: 14px;
+}
+.footer .bottom .right {
+    float: right;
+}
+.footer .bottom .right span {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+.clearfix {
+    clear: both;
+}
+/* footer end*/
